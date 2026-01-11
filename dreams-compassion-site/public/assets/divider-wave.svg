@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="140" viewBox="0 0 1440 140" preserveAspectRatio="none">
+  <path d="M0,70 C120,100 240,120 360,112 C480,104 600,70 720,56 C840,42 960,50 1080,68 C1200,86 1320,110 1440,96 L1440,140 L0,140 Z"
+        fill="#f0e8dc"/>
+  <path d="M0,62 C120,92 240,110 360,104 C480,98 600,66 720,52 C840,38 960,46 1080,64 C1200,82 1320,104 1440,92"
+        fill="none" stroke="#2b6a52" stroke-opacity="0.18" stroke-width="3"/>
+</svg>

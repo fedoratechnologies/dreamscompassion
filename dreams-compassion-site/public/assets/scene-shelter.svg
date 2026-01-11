@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2b6a52" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#7a3f2a" stop-opacity="0.10"/>
+  </linearGradient>
+</defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <path d="M520 110c-76-50-160-30-214 24s-72 150-150 156-144-64-142-122 72-112 154-98 114-12 174-74 134-50 178 114z" fill="#ffffff" opacity="0.55"/>
+  <g transform="translate(150 120)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 120L170 20l130 100" stroke="#1f5b48" stroke-width="5"/>
+    <path d="M70 110v160h240V110" stroke="#1f5b48" stroke-width="5"/>
+    <path d="M150 270V190h80v80" stroke="#1f5b48" stroke-width="5"/>
+    <path d="M106 244c30-22 74-22 104 0" stroke="#7a3f2a" stroke-opacity="0.42" stroke-width="7"/>
+  </g>
+  <text x="42" y="56" font-family="ui-sans-serif, system-ui" font-weight="800" font-size="22" fill="#1f2937" opacity="0.85">Shelter &amp; safety</text>
+  <text x="42" y="84" font-family="ui-sans-serif, system-ui" font-weight="500" font-size="14" fill="#1f2937" opacity="0.62">Connections to safe housing and crisis support.</text>
+</svg>

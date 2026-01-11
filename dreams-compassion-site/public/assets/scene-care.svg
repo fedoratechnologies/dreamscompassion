@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2b6a52" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#7a3f2a" stop-opacity="0.10"/>
+  </linearGradient>
+</defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <path d="M112 120c42-68 126-96 200-64s112 120 188 124 130-40 136-98-54-116-138-112-128 50-190 40-140-14-196 110z" fill="#ffffff" opacity="0.55"/>
+  <g transform="translate(160 110)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M160 270s-120-64-120-160c0-42 34-76 76-76 24 0 46 12 62 34 16-22 38-34 62-34 42 0 76 34 76 76 0 96-120 160-120 160z"
+          fill="#2b6a52" opacity="0.14" stroke="#1f5b48" stroke-opacity="0.55" stroke-width="5"/>
+    <path d="M160 104v82" stroke="#1f5b48" stroke-width="5"/>
+    <path d="M120 146h80" stroke="#1f5b48" stroke-width="5"/>
+    <circle cx="38" cy="56" r="30" fill="#7a3f2a" opacity="0.12" stroke="none"/>
+    <path d="M36 82c18-10 30-24 36-44" stroke="#7a3f2a" stroke-opacity="0.35" stroke-width="7"/>
+  </g>
+  <text x="42" y="56" font-family="ui-sans-serif, system-ui" font-weight="800" font-size="22" fill="#1f2937" opacity="0.85">Care &amp; healing</text>
+  <text x="42" y="84" font-family="ui-sans-serif, system-ui" font-weight="500" font-size="14" fill="#1f2937" opacity="0.62">Referrals and trauma-informed support.</text>
+</svg>
